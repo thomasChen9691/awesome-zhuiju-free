@@ -25,7 +25,7 @@
   <!-- resource-count:start -->
 <a href="resources/resources.json"><img src="https://img.shields.io/badge/已收录-128_个资源-00A98F?style=flat-square" alt="已收录 128 个资源" height="24"></a>
 <!-- resource-count:end -->
-  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--14-00B4D8?style=flat-square" alt="检测时间 2026-12-14" height="24"></a>
+  <a href="https://github.com/laoma528/awesome-zhuiju-free/actions/workflows/check-availability.yml"><img src="https://img.shields.io/badge/检测时间-2026--12--16-00B4D8?style=flat-square" alt="检测时间 2026-12-16" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/stargazers"><img src="https://img.shields.io/github/stars/laoma528/awesome-zhuiju-free?style=flat-square&label=Stars&color=F7B801" alt="GitHub Stars" height="24"></a>
   <a href="https://github.com/laoma528/awesome-zhuiju-free/forks"><img src="https://img.shields.io/github/forks/laoma528/awesome-zhuiju-free?style=flat-square&label=Forks&color=38BDF8" alt="GitHub Forks" height="24"></a>
   <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/许可证-CC_BY_4.0-6F42C1?style=flat-square" alt="许可证 CC BY 4.0" height="24"></a>
@@ -270,7 +270,7 @@
 | [摸鱼儿](<https://www.y456y.com>) | `http://www.y456y.com` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:mo-yu-er -->🟢&#8288;可&#8288;访问<!-- /availability:mo-yu-er --> | <!-- availability-date:mo-yu-er -->2026&#8209;12&#8209;16<!-- /availability-date:mo-yu-er --> |
 | [王二小](<https://www.王二小放牛娃.top>) | `http://new.王二小放牛娃.top` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:wang-er-xiao -->🟢&#8288;可&#8288;访问<!-- /availability:wang-er-xiao --> | <!-- availability-date:wang-er-xiao -->2026&#8209;12&#8209;16<!-- /availability-date:wang-er-xiao --> |
 | [影仓](<https://124.71.19.220/>) | `http://124.71.19.220/c/1` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:ying-cang-tvbox -->🟢&#8288;可&#8288;访问<!-- /availability:ying-cang-tvbox --> | <!-- availability-date:ying-cang-tvbox -->2026&#8209;12&#8209;16<!-- /availability-date:ying-cang-tvbox --> |
-| 肥猫 | `http://肥猫.net/` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:fei-mao -->🔴&#8288;无法&#8288;访问<!-- /availability:fei-mao --> | <!-- availability-date:fei-mao -->2026&#8209;12&#8209;16<!-- /availability-date:fei-mao --> |
+| 肥猫 | `http://肥猫.net/` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:fei-mao -->🟢&#8288;可&#8288;访问<!-- /availability:fei-mao --> | <!-- availability-date:fei-mao -->2026&#8209;12&#8209;16<!-- /availability-date:fei-mao --> |
 | 小盒子4K | `http://xhztv.top/4k.json` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:xiao-he-zi-4k -->🟢&#8288;可&#8288;访问<!-- /availability:xiao-he-zi-4k --> | <!-- availability-date:xiao-he-zi-4k -->2026&#8209;12&#8209;16<!-- /availability-date:xiao-he-zi-4k --> |
 | 创享影视 | `https://ys.cxkjg.cn/api/provide/tvbox` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:chuang-xiang-ying-shi-tvbox -->🔴&#8288;无法&#8288;访问<!-- /availability:chuang-xiang-ying-shi-tvbox --> | <!-- availability-date:chuang-xiang-ying-shi-tvbox -->2026&#8209;12&#8209;16<!-- /availability-date:chuang-xiang-ying-shi-tvbox --> |
 | 老刘备 | `https://raw.liucn.cc/box/m.json` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:lao-liu-bei -->🟢&#8288;可&#8288;访问<!-- /availability:lao-liu-bei --> | <!-- availability-date:lao-liu-bei -->2026&#8209;12&#8209;16<!-- /availability-date:lao-liu-bei --> |
@@ -294,7 +294,7 @@
 | --- | --- | :---: | :---: | :---: |
 | VMA | `https://pan.vma.cc/down.php/f83b92a24d61858666f13c5db938a292.txt` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:vma-iptv-source -->🟢&#8288;可&#8288;访问<!-- /availability:vma-iptv-source --> | <!-- availability-date:vma-iptv-source -->2026&#8209;12&#8209;16<!-- /availability-date:vma-iptv-source --> |
 | 饭太硬 | `http://www.饭太硬.cc/tv` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:fan-tai-ying-iptv -->🟢&#8288;可&#8288;访问<!-- /availability:fan-tai-ying-iptv --> | <!-- availability-date:fan-tai-ying-iptv -->2026&#8209;12&#8209;16<!-- /availability-date:fan-tai-ying-iptv --> |
-| 肥猫 | `http://肥猫.net/tv` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:fei-mao-iptv -->🔴&#8288;无法&#8288;访问<!-- /availability:fei-mao-iptv --> | <!-- availability-date:fei-mao-iptv -->2026&#8209;12&#8209;16<!-- /availability-date:fei-mao-iptv --> |
+| 肥猫 | `http://肥猫.net/tv` | 🌟&#8288;🌟&#8288;🌟&#8288;🌟&#8288;🌟 | <!-- availability:fei-mao-iptv -->🟢&#8288;可&#8288;访问<!-- /availability:fei-mao-iptv --> | <!-- availability-date:fei-mao-iptv -->2026&#8209;12&#8209;16<!-- /availability-date:fei-mao-iptv --> |
 
 <p align="right"><a href="#精选资源">返回分类导航</a></p>
 
